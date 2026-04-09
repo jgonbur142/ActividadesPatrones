@@ -1,7 +1,6 @@
 package ejercicioFactory;
 
 public class NotificacionFactory{
-	TipoNotificacion tipoNotificacion;
 	
 	Notificacion crearNotificacion(TipoNotificacion tipo) {
 		
