@@ -4,12 +4,19 @@ public class NotificacionFactory{
 	
 	Notificacion crearNotificacion(TipoNotificacion tipo) {
 		
-		if (tipo.toString().trim().toLowerCase() == "email") {
+		switch (tipo) {
+		case EMAIL ->{
 			return new EmailNotificacion();
-		}else if (tipo.toString().trim().toLowerCase() == "push") {
+		}
+		case PUSH -> {
 			return new PushNotification();
-		}else{// (tipo.toString().trim().toLowerCase() == "sms") {
+		}
+		case SMS -> {
 			return new SmsNotification();
 		}
+		default -> {
+			return null;
+		}
+	}
 	}
 }
